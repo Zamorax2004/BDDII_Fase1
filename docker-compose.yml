@@ -1,0 +1,11 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: MYSQL_Container_BDDII
+    environment:
+      MYSQL_DATABASE: Fase1_BDDII 
+      MYSQL_ROOT_PASSWORD: 1234
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./init:/docker-entrypoint-initdb.d
